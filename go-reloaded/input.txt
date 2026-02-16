@@ -1,0 +1,9 @@
+It has been 10 (bin) years since the launch.
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
+	words = piscine.HandleBin(words)
